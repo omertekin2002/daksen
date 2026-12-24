@@ -3,9 +3,9 @@
 Source for the 48-second edit planned in [the storyboard](../storyboard/README.md).
 1080x1920, 30 fps, with an original soundtrack made in code.
 
-**The finished video, his photo and his CV are not in this repo**, because the
-repo is public and nobody has agreed to that yet. `setup.sh` downloads the photo
-and CV from their public pages.
+A web-size copy of the finished video is in [docs/media](../docs/media/edit.mp4)
+and plays on the website. The full-size video, the original photo and his CV are
+not in this repo. `setup.sh` downloads the photo and CV from their public pages.
 
 ## Build it
 

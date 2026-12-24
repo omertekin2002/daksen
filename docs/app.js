@@ -1,7 +1,3 @@
-// To add the finished edit: put the files in media/ and set this to
-// {src: 'media/edit.mp4', poster: 'media/cover.jpg'}
-const VIDEO = null;
-
 const $ = s => document.querySelector(s), root = document.documentElement;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.add('js');
@@ -17,7 +13,9 @@ const combos = (list, k) => k === 0 ? [[]] : list.flatMap((x, i) => combos(list.
 const press = (node, fn) => { node.addEventListener('click', fn); node.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } }); };
 
 // ---------- video, sound, name
-if (VIDEO) { const v = $('#watch video'); v.src = VIDEO.src; v.poster = VIDEO.poster; $('#watch').hidden = false; v.addEventListener('play', () => setSound(false)); }
+// the video and the page soundtrack never play over each other
+const video = $('#watch video');
+video.addEventListener('play', () => setSound(false));
 
 const track = $('#track'), soundBtn = $('#sound');
 let raf = 0;
@@ -29,7 +27,7 @@ function setSound(on) {
   soundBtn.textContent = 'SOUND: ' + (on ? 'ON' : 'OFF');
   soundBtn.setAttribute('aria-pressed', on);
   cancelAnimationFrame(raf);
-  if (on) { track.play().catch(() => setSound(false)); if (!calm) beat(); } else { track.pause(); root.style.setProperty('--pulse', 0); }
+  if (on) { video.pause(); track.play().catch(() => setSound(false)); if (!calm) beat(); } else { track.pause(); root.style.setProperty('--pulse', 0); }
 }
 soundBtn.addEventListener('click', () => setSound(track.paused));
 
