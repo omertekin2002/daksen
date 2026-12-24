@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTIVE: UNKNOWN</title>
+<meta name="description" content="A student-made file on Prof. Deniz Aksen. Every fact in it is real.">
+<!-- Kept out of search engines until he has said he is happy with it. Remove this line to change that. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0a">
+<meta property="og:title" content="MOTIVE: UNKNOWN">
+<meta property="og:description" content="Every fact in this file is real.">
+<meta property="og:image" content="https://omertekin2002.github.io/daksen/media/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<noscript><style>#sound,#defend,#oil,.hp,.answers,.verdict,.swarm canvas,a[href="#defend"]{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#evidence">Skip to the file</a>
+<header class="strip">
+  <span>SUBJECT FILE <b>89-A</b></span>
+  <button id="sound" type="button" aria-pressed="false">SOUND: OFF</button>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="title">
+  <h1 id="title"><span>MOTIVE:</span> <span class="amber">UNKNOWN<i class="cursor" aria-hidden="true"></i></span></h1>
+  <dl class="fields">
+    <div><dt>Subject</dt><dd><button id="redacted" type="button"><span class="name">PROF. DENİZ AKSEN</span><span class="ink" aria-hidden="true">TAP TO DECLASSIFY</span></button></dd></div>
+    <div><dt>Occupation</dt><dd lang="tr">HOCA</dd></div>
+    <div><dt>At Koç since</dt><dd>2003</dd></div>
+  </dl>
+  <p class="lede">Every fact in this file is real. Most of it comes from his CV, his papers and his own writing.</p>
+  <a class="btn" href="#evidence">Open the file</a>
+</section>
+
+<section class="watch" id="watch" aria-labelledby="watch-h" hidden>
+  <h2 id="watch-h">Watch the edit</h2>
+  <video controls playsinline preload="none"></video>
+</section>
+
+<section class="paper evidence" id="evidence" aria-labelledby="ev-h">
+  <div class="wrap">
+    <h2 id="ev-h">It sounds classified.<br>It’s his CV.</h2>
+    <p class="intro">Lines from three real titles, and one real project. Tap one to see what it means.</p>
+    <div class="lines">
+      <details>
+        <summary><span class="hl">Facilities under imminent attack</span></summary>
+        <div class="body"><p>You choose where to build and what to protect. A smart attacker then destroys the few unprotected sites that hurt you most. The paper searches for the plan that holds up best.</p>
+        <p class="src">From a 2012 paper with Necati Aras, Computers &amp; Operations Research. <a href="#defend">Try it yourself</a></p></div>
+      </details>
+      <details>
+        <summary><span class="hl">Battlefield VRP: clash of formulations…</span></summary>
+        <div class="body"><p>VRP is the vehicle routing problem: planning delivery routes. The armies are different ways of writing that problem down, tested against each other.</p>
+        <p class="src">From a conference title. Corsica, 2015.</p></div>
+      </details>
+      <details>
+        <summary><span class="hl">Anatomy of a scientific failure</span></summary>
+        <div class="body"><p>He put the word failure in the title himself. The talk was about a saddle point algorithm, the same subject as his master’s thesis.</p>
+        <p class="src">From a talk title. Cortona, Italy, 1997.</p></div>
+      </details>
+      <details>
+        <summary><span class="hl">Target: <span lang="tr">Mecidiyeköy</span></span></summary>
+        <div class="body"><p>The target was the traffic lights. He co-wrote a paper on how to set them.</p>
+        <p class="src">The headline is ours. The paper is <span lang="tr">“Mecidiyeköy Meydanındaki Trafik Işıklarının Düzenlenmesi”</span>, 1994, with <span lang="tr">Murat Aksu, İ. Kuban Altınel and M. Bayram Yıldırım</span>.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="game" id="defend" aria-labelledby="df-h">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 id="df-h">Defend the network</h2>
+      <p>Each dot uses its nearest site. You have <b>three shields</b>. The attacker will take out the three unprotected sites that hurt you most, and every dot has to travel to whatever is left.</p>
+      <p class="status" id="df-status" role="status">Tap three sites to protect them.</p>
+      <div class="acts"><button class="btn" id="df-go" type="button" aria-disabled="true">Start the attack</button><button class="btn ghost" id="df-new" type="button">New map</button></div>
+    </div>
+    <svg id="df-map" class="map" viewBox="0 0 600 600" role="group" aria-label="Map with eight sites"></svg>
+  </div>
+</section>
+
+<section class="exam" id="exam" aria-labelledby="ex-h">
+  <div class="wrap" lang="tr">
+    <div class="hp"><span>ÖĞRENCİ</span><div class="bar" role="img" aria-label="Can: yüzde 100"><i></i></div></div>
+    <p class="qno">SORU 1</p>
+    <h2 id="ex-h">İnternet ile World Wide Web (kısaca Web) arasındaki fark nedir?</h2>
+    <p class="gloss" lang="en">The question he says he has asked students for years: what is the difference between the Internet and the Web?</p>
+    <div class="answers">
+      <button type="button">Aynı şey.</button>
+      <button type="button">Biri telefonda, diğeri bilgisayarda.</button>
+      <button type="button" data-ok>İnternet altyapıdır, Web onun üzerinde çalışır.</button>
+      <button type="button">Web daha hızlısı.</button>
+    </div>
+    <p class="verdict" id="ex-out" role="status"></p>
+  </div>
+</section>
+
+<section class="game oil" id="oil" aria-labelledby="oil-h">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 id="oil-h">Objective: used cooking oil</h2>
+      <p>One line of his joint research plans trucks that collect used frying oil from restaurants, caterers and hotels, so a plant can turn it into biodiesel.</p>
+      <p>Start at the plant and tap every stop in the order you would drive it. The truck goes back to the plant at the end, and that leg counts too.</p>
+      <p class="status" id="oil-status" role="status">Nine stops to go.</p>
+      <div class="acts"><button class="btn" id="oil-undo" type="button" aria-disabled="true">Undo</button><button class="btn ghost" id="oil-new" type="button">New map</button></div>
+      <p class="fine">The real problem is much harder. It also decides which places to visit at all, on which days, with how many trucks, and how much fresh oil to buy when the collected oil runs short.</p>
+      <p class="fine">Research with <span lang="tr">Onur Kaya, F. Sibel Salman, Yeliz Akça and Özge Tüncel</span>, 2012 and 2014.</p>
+    </div>
+    <svg id="oil-map" class="map" viewBox="0 0 600 600" role="group" aria-label="Map with a plant and nine stops"></svg>
+  </div>
+</section>
+
+<section class="record" aria-labelledby="rec-h">
+  <div class="wrap">
+    <div class="swarm"><canvas id="swarm" width="1200" height="1200" role="img" aria-label="2,521 dots, one of them amber"></canvas>
+      <div><h2 id="rec-h">One dot in <span class="amber">2,521</span></h2>
+      <p>That is how many teams entered this category of Google’s 2014 Online Marketing Challenge. The student team he mentored came <b>19th in the world</b> and <b>1st in Turkey</b>.</p>
+      <p class="src">AdWords Business category.</p></div></div>
+    <h2 class="sub">Known movements</h2>
+    <ol class="time">
+      <li><b>1989</b><p>Graduates from <span lang="tr">İstanbul Erkek Lisesi</span>. His class is called <strong lang="tr">Efsane-89-A</strong>. <span lang="tr">Efsane</span> means legend.</p></li>
+      <li><b>1992</b><p>Has his first online chat, from a lab at <span lang="tr">Boğaziçi</span>, with strangers in New York.</p></li>
+      <li><b>1994</b><p>Queues for the one lab terminal that can read email, then sits down <q lang="tr">Kaptan Kirk edasıyla</q>, with the air of Captain Kirk.</p></li>
+      <li><b>1998</b><p>Publishes a book, Teach Yourself GAMS, five years before finishing his PhD.</p></li>
+      <li><b>2003</b><p>Finishes his PhD at Purdue, on the logistics of shops starting to sell online. Joins <span lang="tr">Koç</span>.</p></li>
+      <li><b>2026</b><p>His work has been cited 2,417 times, according to Google Scholar on 24 December.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="motive" id="motive" aria-labelledby="mo-h">
+  <div class="stick">
+    <h2 id="mo-h"><span class="m1">MOTIVE:</span>
+      <span class="m2" aria-hidden="true"><span id="unk">UNKNOWN</span><i class="cursor"></i></span>
+      <span class="m3"><span class="hl2">“dedication</span> <span class="hl2">to his</span> <span class="hl2">students”</span></span></h2>
+    <p class="cite">From the citation of his Outstanding Teaching Award, College of Administrative Sciences and Economics.</p>
+    <p class="thanks" lang="tr">Teşekkürler, hocam.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Made by a student, as a thank-you.</b> This is not an official Koç University page. The two games are simple toys inspired by the research, not his actual models.</p>
+    <p>Sources: <a href="https://cdn.ku.edu.tr/resume/daksen.pdf">his CV</a>, <a href="https://cdn.ku.edu.tr/cdn/files/pr/web/kule/kule-dergisi-sayi-38.pdf">KULE magazine 38</a>, <a href="https://cdn.ku.edu.tr/cdn/files/pr/web/frontier-magazine/FRONTIER9_web1.pdf">Frontier magazine 9</a>, <a href="https://www.marketingturkiye.com.tr/haberler/250-dolarlik-reklam-butcesiyle-googleda-harikalar-yaratti/">Marketing Türkiye</a>, <a href="https://www.semrush.com/user/182771553/">his Semrush bio</a> and <a href="https://scholar.google.com/citations?user=6ZxfqycAAAAJ&amp;hl=en">Google Scholar</a>. Research notes are <a href="https://github.com/omertekin2002/daksen">on GitHub</a>.</p>
+  </div>
+</footer>
+<audio id="track" src="media/soundtrack.m4a" loop preload="none"></audio>
+<script src="app.js"></script>
+</body>
+</html>
