@@ -1,0 +1,11 @@
+{
+  "name": "motive-unknown",
+  "private": true,
+  "type": "module",
+  "scripts": { "audio": "python3 audio.py", "render": "node render.mjs" },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@imgly/background-removal-node": "^1.4.5"
+  }
+}
