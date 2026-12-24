@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Motive: Unknown storyboard</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--k:#0b0b0a;--w:#ece7da;--a:#ffb000;--r:#c8321f;--g:#8c877b}
+*{box-sizing:border-box;margin:0}
+body{background:#1b1a18;color:var(--w);font:15px/1.4 "Liberation Sans",Arial,sans-serif;padding:40px;max-width:1880px;margin:auto}
+h1{font-size:44px;letter-spacing:-1px}.sub{color:var(--g);margin:6px 0 10px;font-size:18px}
+h2{font-size:20px;color:var(--a);margin:30px 0 12px;border-top:1px solid #3a3833;padding-top:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(410px,1fr));gap:26px 24px}
+.t{display:flex;gap:10px;font-weight:700;margin-bottom:7px}.t span{color:var(--g);font-weight:400}
+.fs{display:flex;gap:10px}.n{margin-top:8px;color:#c9c3b5;min-height:42px;max-width:400px}
+.f{width:200px;height:356px;background:var(--k);position:relative;overflow:hidden;border:1px solid #45423b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;
+font-family:"Liberation Sans Narrow","Arial Narrow",Arial,sans-serif;font-weight:700;font-size:25px;line-height:1.08}
+.f i{position:absolute;top:7px;left:8px;font:11px "Liberation Mono",monospace;color:var(--g)}
+.f u{position:absolute;bottom:34px;left:8px;right:8px;text-decoration:none;font:700 11px/1.25 "Liberation Mono",monospace;color:var(--a)}
+.paper{background:var(--w);color:#12110f}.paper u,.paper i{color:#5d574a}
+.a{color:var(--a)}.m{font-family:"Liberation Mono",monospace;font-size:23px;line-height:1.25}.s{font-size:22px}.b{font-size:40px}.x{font-size:62px}
+mark{background:var(--a);color:#12110f;padding:0 4px}.bar{background:var(--w);color:var(--w);padding:0 5px}
+.st{border:4px solid var(--r);color:#ff6a55;padding:5px 8px;transform:rotate(-6deg);font-size:21px}.paper .st{color:var(--r)}
+.p{width:120px;height:150px;border:2px solid var(--w);background:radial-gradient(circle,#bdb8ab 32%,transparent 34%) 0 0/9px 9px,#2a2925;display:flex;align-items:center;justify-content:center}
+.p b{background:#0b0b0a;font-size:15px;padding:3px 6px}.full{position:absolute;inset:0;width:auto;height:auto;border:0}.half{background-color:#111;clip-path:inset(0 0 45% 0)}
+.on{position:relative;z-index:2;background:var(--k);padding:3px 8px}.hp{height:12px;width:150px;border:2px solid var(--w);margin-bottom:14px}.hp em{display:block;height:100%;background:var(--r)}
+.box{border:2px solid var(--w);padding:8px;font:700 19px "Liberation Mono",monospace;margin-top:14px;color:var(--a)}
+.l{width:36px;height:36px;border-radius:50%;border:2px solid var(--g);margin:3px}
+</style></head><body>
+<h1>MOTIVE: UNKNOWN</h1>
+<div class="sub">Hype edit for Prof. Deniz Aksen. 9:16, 48 seconds, 24 bars at 120 BPM (1 bar = 2 seconds, 1 beat = 0.5 seconds). Dotted boxes stand for the real portrait.</div>
+<div id="o"></div>
+<script>
+const P=(c,t)=>`<div class="p ${c||''}"><b>${t||'PORTRAIT'}</b></div>`;
+const f=(b,h,c,tag)=>`<div class="f ${c||''}"><i>${b}</i>${h}${tag?`<u>${tag}</u>`:''}</div>`;
+const S=[
+['BUILD',[
+[[f('b1-4','<span><mark>FACILITIES UNDER IMMINENT ATTACK</mark></span>','paper')],'Printed type on paper from frame 1. Slow push in. One sub hit.'],
+[[f('b1-2','<span class="st">CLASSIFIED?</span>','paper'),f('b3-4','<span class="st">NO. IT\'S HIS CV.</span>','paper','FROM A REAL PAPER TITLE')],'Pull back: it is one line on a real CV. Crop out contact details.'],
+[[f('b1-2',P('','&nbsp;?&nbsp;')+'<br>SUBJECT:<br><span class="bar">AKSEN</span>'),f('b3-4',P('','&nbsp;?&nbsp;')+'<br>OCCUPATION:<br><span class="a">HOCA</span>')],'Dossier page. Photo slot is blank. Heartbeat kick starts.'],
+[[f('b1-4','<span class="m">MOTIVE:<br><span class="a">UNKNOWN_</span></span>')],'Quietest moment. This sets up the ending, so hold it.'],
+[[f('b1-2','FIRST CONTACT:<br><span class="a b">1992</span>'),f('b3-4','<span class="a">STRANGERS.<br>NEW YORK.</span>','','HIS FIRST ONLINE CHAT')],'Amber monitor glow. No invented chat text. Modem-style synth.'],
+[[f('b1-2','<span class="s">MECİDİYEKÖY,<br>1994</span>'),f('b3-4','<span class="l" style="background:#c8321f"></span><span class="l"></span><span class="l"></span><br>TARGET:<br>TRAFFIC LIGHTS','','CO-WRITTEN PAPER')],'Played completely straight. Polite "ding" as the light turns green.'],
+[[f('b1-4','ANATOMY OF A SCIENTIFIC FAILURE','','REAL TALK TITLE, 1997')],'Tape stop. Text dead still for the full bar.'],
+[[f('b1-3',P('full half','EYES ONLY')+'<span class="m a on" style="margin-top:210px;font-size:17px">LOADING<br>SUBJECT...</span>'),f('b4','')],'Portrait loads in strips and stalls above the mouth. Then black and total silence.'],
+]],
+['DROP 1',[
+[[f('b1',P('full','THE LAUGH')),f('b2, b3, b4',P('full','PORTRAIT')+'<span class="on" style="margin-top:170px">PROF.<br>DENİZ<br>AKSEN</span>')],'The laugh IS the drop: no text on beat 1. Then one word per beat.'],
+[[f('b1-2','<span style="font-size:43px">EFSANE</span><span class="a" style="font-size:52px">-89-A</span>'),f('b3-4','<span style="font-size:40px">EFSANE<br><span class="a">-89-A</span></span><br><span class="st">GERÇEK SINIF LAKABI</span>')],'Slam the cliché, then bolt on "-89-A". Stamp: "real class nickname".'],
+[[f('b1-2','BATTLEFIELD VRP:','','CORSICA, 2015'),f('b3-4','<span style="font-size:20px">CLASH OF FORMULATIONS...</span>','','CORSICA, 2015')],'Two armies of delivery vans charge, then politely weave through each other.'],
+[[f('b1-4','<span class="s">"...Kaptan Kirk edasıyla otururduk"</span>','','HIS WORDS, KULE 38')],'Starfield made of @ signs. No Star Trek pictures or music.'],
+[[f('b1-2','<span class="b">40-NODE TESTS</span>'),f('b3-4','HIS TEAM:<br><span class="a x">6</span><span class="a">MINUTES</span>','','40-NODE TESTS')],'Stopwatch slam. Joint work, so it says "his team".'],
+[[f('b1-3','SOLVER,<br>4 HOURS:<br><span class="a">NOT MATCHED</span>','','40-NODE TESTS'),f('b4','')],'Hold music while the solver runs. Hard cut to black.'],
+]],
+['BREAKDOWN: THE QUESTION',[
+[[f('b1-4','<span class="s">İnternet ile World Wide Web (...)</span>','','SORU 1')],'Show it whole for the full bar. This is his classic question to students.'],
+[[f('b1-2','<span class="s">arasındaki fark nedir?</span>','','SORU 1'),f('b3-4','<div class="hp"><em style="width:4%"></em></div><span class="s">ÖĞRENCİ:</span><div class="box">Aynı şey.</div>','','SORU 1')],'The student types "same thing". The student\'s health bar drains to zero.'],
+]],
+['DROP 2',[
+[[f('b1-2','<span class="b" style="color:#ff6a55">YANLIŞ.</span>'),f('b3-4',P('full','PORTRAIT')+'<div class="on" style="margin-top:130px"><div class="hp"><em style="width:100%"></em></div><span class="a">2,417</span><br><span class="s">CITATIONS</span></div>','','<span class="on">GOOGLE SCHOLAR, 24.12.2026</span>')],'Game interface type, so nobody thinks he said it. Boss health bar is full.'],
+[[f('b1-4','<span class="a">TARGETS:</span><br><span class="s">RESTAURANTS<br>CATERERS<br>HOTELS</span>')],'One word per beat, stacking. Map pins only, never crosshairs.'],
+[[f('b1-4','OBJECTIVE:<br><span class="a">USED<br>COOKING<br>OIL</span>','','BIODIESEL RESEARCH, 2014')],'Frying sizzle for two beats, then the track slams back in.'],
+[[f('b1-2','TEAM HE<br>MENTORED','','GOOGLE ONLINE MARKETING CHALLENGE 2014'),f('b3-4','<span class="a b">2,521</span>TEAMS','','MENTORED TEAM, GOOGLE ONLINE MARKETING CHALLENGE 2014')],'A swarm of dots with one amber dot. Keep the credit tag on.'],
+[[f('b1-2','<span class="a x">19TH</span>IN THE WORLD','','MENTORED TEAM, GOOGLE ONLINE MARKETING CHALLENGE 2014'),f('b3-4','<span class="a x">1ST</span>IN TURKEY','','MENTORED TEAM, GOOGLE ONLINE MARKETING CHALLENGE 2014')],'"1ST" is the last big hit of the track.'],
+]],
+['PAYOFF',[
+[[f('b1-2','<span class="m">MOTIVE:<br><span class="a">UNKNOWN_</span></span>'),f('b3-4','<span class="m">MOTIVE:<br><span class="a">_</span></span>')],'Exact copy of the bar 4 frame. Then "UNKNOWN" is deleted.'],
+[[f('b1-4','<span class="s">"DEDICATION<br>TO HIS<br>STUDENTS"</span>','paper','OUTSTANDING TEACHING AWARD CITATION')],'One hit, then still. The joke turns sincere.'],
+[[f('b1-3',P('','PORTRAIT')+'<br><span class="s">TEŞEKKÜRLER, HOCAM.</span>','','KOÇ, SINCE 2003'),f('b4','<span class="m">SORU 2:<br>_</span>')],'Clean, uncropped portrait in the dossier slot. Cuts straight back to bar 1.'],
+]]];
+let n=0,h='';for(const [t,bs] of S){h+=`<h2>${t}</h2><div class="row">`;for(const [fr,note] of bs){const s=n*2;n++;const z=x=>'0:'+String(x).padStart(2,'0');h+=`<div><div class="t">${n}<span>${z(s)}-${z(s+2)}</span></div><div class="fs">${fr.join('')}</div><div class="n">${note}</div></div>`}h+='</div>'}
+document.getElementById('o').innerHTML=h;
+</script></body></html>

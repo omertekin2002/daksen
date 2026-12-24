@@ -28,7 +28,7 @@ against the linked source, unless marked otherwise. Anything shaky is under
 | 19th in the world, 1st in Turkey | Student team he mentored, Google Online Marketing Challenge 2014, out of 2,521 teams | [CV], [Marketing Türkiye] |
 | First online chat in 1992 | On an amber monitor at Boğaziçi, with strangers in New York | [KULE 38] |
 | Captain Kirk | Compares sitting down at the email terminal in 1994 to commanding the Enterprise | [KULE 38] |
-| Six minutes vs four hours | His team's algorithm beat commercial solver results on the 40-node test cases | [Frontier 9] |
+| Six minutes vs four hours | On 40-node test cases, his team's algorithm finished in six minutes with results a commercial solver had not matched after four hours. Only true at that size | [Frontier 9] |
 | Mecidiyeköy traffic lights | Co-wrote a 1994 paper on fixing them | [CV] |
 
 ## Timeline
@@ -46,14 +46,15 @@ against the linked source, unless marked otherwise. Anything shaky is under
 | 2011 | Mentors a Google Online Marketing Challenge semi-finalist team: top 100 of 3,082 |
 | 2013 | Associate Professor. Omega Best Reviewer Award |
 | 2014 | Mentors the Google challenge world finalist team |
-| 2018 | Outstanding Teaching Award of his college, dated 26 April 2018 in the CV (see the date conflict below) |
+| 2018 or 2019 | Outstanding Teaching Award of his college (sources disagree on the year) |
 
 Main source: [CV], dated September 2022. The 1989 entry is from the
 [Semrush bio] and the 1992 entry is from [KULE 38].
 
 ## Numbers
 
-- **1,902 citations, h-index 20** on [OpenAlex], read on 24 December 2026.
+- **2,417 citations, h-index 22** on [Google Scholar], or 1,902 and 20 on the
+  stricter [OpenAlex]. Both read on 24 December 2026. Pick one and do not mix.
 - **10 papers with 100+ citations each** on OpenAlex.
 - **21 journal articles** in Science Citation Index journals, as of the 2022 CV.
 - **18 semesters** of Electronic Commerce Management and **14** of Management
@@ -91,7 +92,7 @@ Main source: [CV], dated September 2022. The 1989 entry is from the
   black-and-white monitor with the air of Captain Kirk, commander of the
   starship Enterprise) [KULE 38]
 - *"One liter of WVO poured down the drain can contaminate one million liters of
-  water"* (WVO is waste vegetable oil) [Frontier 9]
+  water"* (WVO is waste vegetable oil; he is citing an industry association) [Frontier 9]
 
 ## Footage, audio and images
 
@@ -101,7 +102,7 @@ with him confirmed on camera has been found.
 | What | Notes |
 |---|---|
 | [Student tribute video](https://www.youtube.com/watch?v=ASRRS98iLF4) | 1:16, from Koç's international office: an exchange student's message dedicated to him. Ask or credit the student before using it |
-| [E-commerce lecture](https://www.youtube.com/watch?v=Hz2ZlqSclk4) | 1:45:25, for small businesses in Erzincan. Seems to be slides only, so probably a voice source |
+| [E-commerce lecture](https://www.youtube.com/watch?v=Hz2ZlqSclk4) | 1:45:25, for small businesses in Erzincan. A search result names him as the speaker. Seems to be slides only, so probably a voice source. Confirm it is him before using it |
 | [Kubix Digital podcast](https://kubix.digital/podcast/talking-about-google-ads-workshops-at-koç-university-with-assoc-prof-deniz-aksen-english/) | In English, about the Google Ads workshops at Koç. The page would not load here |
 | [Portrait](https://static.semrush.com/blog/uploads/user/87/24/872403870031ad65848eaf6b4651bddf.jpg) | 1348x2112, black and white, laughing. The best still found |
 | [Frontier 9] | His article and a very small formal portrait (PDF page 17) |
@@ -113,25 +114,34 @@ the contact details.
 
 ## Do not put on screen yet
 
-- **"Professor" or "Associate Professor".** The 2022 CV says Associate
-  Professor; newer profiles say Professor. Check the Koç faculty page, or just
-  use "Deniz Hoca".
-- **The teaching award year.** The CV says 26 April 2018; his Semrush bio says
-  2019. Probably one award, not two.
-- **A 2024-25 teaching award.** It appeared in one search summary and could not
-  be confirmed.
-- **Google Scholar numbers** (2,417 citations, h-index 22). Read once, but the
-  second check was blocked. Use OpenAlex or look at the profile yourself.
+- **The teaching award year.** The CV says 26 April 2018. His Semrush bio and a
+  search summary of Koç's own awards page say 2019. It is probably one award,
+  so show it without a year.
+- **"Top 15 in the world".** Sources call the 2014 Google team both "19th in the
+  world" and "one of 15 finalists" without explaining how. Use "19th in the
+  world".
 - **The number of countries in the 2014 Google challenge.** The CV says 80, the
   press says 64. The team count, 2,521, matches in both.
 - **"Area Editor" in the present tense.** He held that role at *Networks and
   Spatial Economics* from 2015 and it is in the 2022 CV, but the journal's
   current board does not list him.
+- **The March 2026 "SMART-Switch" seminar.** Listed in search results only, and
+  its "zero risk" title should not be shown as a financial claim.
+
+## Settled in the final check
+
+- **Title: "Prof. Deniz Aksen".** His Google Scholar profile says Professor, and
+  a former PhD student's page lists him as "Prof. Dr.". The 2022 CV's
+  "Associate Professor" looks out of date. The Koç faculty page was only seen
+  as a search summary, so give it a quick look before you export.
+- **No 2024-25 teaching award.** An early search summary suggested one, but the
+  winner from his college that year was someone else.
 
 [CV]: https://cdn.ku.edu.tr/resume/daksen.pdf
 [Semrush bio]: https://www.semrush.com/user/182771553/
 [Marketing Türkiye]: https://www.marketingturkiye.com.tr/haberler/250-dolarlik-reklam-butcesiyle-googleda-harikalar-yaratti/
 [KULE 38]: https://cdn.ku.edu.tr/cdn/files/pr/web/kule/kule-dergisi-sayi-38.pdf
 [Frontier 9]: https://cdn.ku.edu.tr/cdn/files/pr/web/frontier-magazine/FRONTIER9_web1.pdf
+[Google Scholar]: https://scholar.google.com/citations?user=6ZxfqycAAAAJ&hl=en
 [OpenAlex]: https://openalex.org/A5042230827
 [arXiv]: https://arxiv.org/pdf/2012.15320
